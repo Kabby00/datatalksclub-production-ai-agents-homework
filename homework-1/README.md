@@ -21,3 +21,7 @@ Generated 10 die-cut kawaii cat stickers in a single GPU run on Nebius Serverles
 - `sticker-pack-sheet.png` — Combined 5×2 sticker pack sheet.
 - `assets/` — Individual 512×512 PNG stickers (`asset-000-jump-happy.png` to `asset-009-cool-sit.png`).
 - `metrics.json` — Recorded latencies, configuration, and SHA-256 asset hashes.
+
+## Credits
+
+Based on **Module 1** of the [DataTalksClub — Production AI Agents for Generative Media](https://github.com/DataTalksClub/production-ai-agents-for-media-generation) course, run on Nebius Serverless AI.
