@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "mode": "endpoint",
+  "startup_s": 0.0,
+  "ready_wait_s": 27.8154,
+  "load_s": 27.8154,
+  "latency_s": [
+    7.3068,
+    2.8106,
+    2.8997,
+    2.9192,
+    2.9293,
+    2.8971,
+    2.8354,
+    2.9767,
+    3.012,
+    2.9217
+  ],
+  "billable_s": null,
+  "billing_basis": "unavailable",
+  "config": {
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "prompts": [
+      "die-cut kawaii sticker of a cute little orange tabby kitten with big round amber eyes, white paws, and a small red collar with a gold bell, jumping high in mid-air with all four paws stretched out and a huge joyful open-mouth grin, die-cut kawaii chibi sticker, exaggerated cartoon pose and facial expression, bold clean dark outline, thick white sticker border, flat cel-shaded vector illustration, full body, solid pure white background, no text",
+      "die-cut kawaii sticker of a cute little orange tabby kitten with big round amber eyes, white paws, and a small red collar with a gold bell, lying flat on its belly with chin resting on the floor, droopy eyes and a giant yawn, die-cut kawaii chibi sticker, exaggerated cartoon pose and facial expression, bold clean dark outline, thick white sticker border, flat cel-shaded vector illustration, full body, solid pure white background, no text",
+      "die-cut kawaii sticker of a cute little orange tabby kitten with big round amber eyes, white paws, and a small red collar with a gold bell, lying on its back rolling with paws in the air, laughing hysterically with closed eyes, die-cut kawaii chibi sticker, exaggerated cartoon pose and facial expression, bold clean dark outline, thick white sticker border, flat cel-shaded vector illustration, full body, solid pure white background, no text",
+      "die-cut kawaii sticker of a cute little orange tabby kitten with big round amber eyes, white paws, and a small red collar with a gold bell, sitting and happily munching on a big grilled fish held in both paws, puffed cheeks and starry eyes, die-cut kawaii chibi sticker, exaggerated cartoon pose and facial expression, bold clean dark outline, thick white sticker border, flat cel-shaded vector illustration, full body, solid pure white background, no text",
+      "die-cut kawaii sticker of a cute little orange tabby kitten with big round amber eyes, white paws, and a small red collar with a gold bell, leaping backward in extreme shock, fur standing on end, jaw dropped wide and bulging eyes, die-cut kawaii chibi sticker, exaggerated cartoon pose and facial expression, bold clean dark outline, thick white sticker border, flat cel-shaded vector illustration, full body, solid pure white background, no text",
+      "die-cut kawaii sticker of a cute little orange tabby kitten with big round amber eyes, white paws, and a small red collar with a gold bell, standing and stomping furiously with clenched paws, puffed angry cheeks and furrowed brows, die-cut kawaii chibi sticker, exaggerated cartoon pose and facial expression, bold clean dark outline, thick white sticker border, flat cel-shaded vector illustration, full body, solid pure white background, no text",
+      "die-cut kawaii sticker of a cute little orange tabby kitten with big round amber eyes, white paws, and a small red collar with a gold bell, lying face-down collapsed on the floor sobbing dramatically with waterfall anime tears, die-cut kawaii chibi sticker, exaggerated cartoon pose and facial expression, bold clean dark outline, thick white sticker border, flat cel-shaded vector illustration, full body, solid pure white background, no text",
+      "die-cut kawaii sticker of a cute little orange tabby kitten with big round amber eyes, white paws, and a small red collar with a gold bell, peeking sideways from the edge, waving one paw with a playful wink and silly tongue out, die-cut kawaii chibi sticker, exaggerated cartoon pose and facial expression, bold clean dark outline, thick white sticker border, flat cel-shaded vector illustration, full body, solid pure white background, no text",
+      "die-cut kawaii sticker of a cute little orange tabby kitten with big round amber eyes, white paws, and a small red collar with a gold bell, curled up hugging a giant red heart tightly with huge glowing heart-shaped eyes, die-cut kawaii chibi sticker, exaggerated cartoon pose and facial expression, bold clean dark outline, thick white sticker border, flat cel-shaded vector illustration, full body, solid pure white background, no text",
+      "die-cut kawaii sticker of a cute little orange tabby kitten with big round amber eyes, white paws, and a small red collar with a gold bell, leaning back coolly with arms crossed, wearing oversized dark sunglasses and a confident smirk, die-cut kawaii chibi sticker, exaggerated cartoon pose and facial expression, bold clean dark outline, thick white sticker border, flat cel-shaded vector illustration, full body, solid pure white background, no text"
+    ],
+    "seeds": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "params": {
+      "width": 512,
+      "height": 512,
+      "num_inference_steps": 20,
+      "guidance_scale": 4.5,
+      "negative_prompt": ""
+    }
+  },
+  "env": {
+    "driver": null,
+    "cuda": null,
+    "torch": null,
+    "diffusers": null,
+    "peak_vram_gb": null,
+    "gpu": "L40S"
+  },
+  "assets": [
+    {
+      "file": "asset-000-jump-happy.png",
+      "bytes": 243847,
+      "sha256": "4e1d872e77260c19edc4d8f03e8b33aabf75bd528159971a988e9bd07d44edbf"
+    },
+    {
+      "file": "asset-001-belly-sleepy.png",
+      "bytes": 181043,
+      "sha256": "1a2c2c292d1d43afab8572597d509b2b529758117f1f5a4a251d5bfbc450c7cf"
+    },
+    {
+      "file": "asset-002-back-laugh.png",
+      "bytes": 221920,
+      "sha256": "848ca4deb1f47a5fdad858550c67d337f8ba293d263e9c26e5cc00319e4a39f3"
+    },
+    {
+      "file": "asset-003-eat-fish.png",
+      "bytes": 184113,
+      "sha256": "2b4604c346ad867ce7af3bdc74999417034a9f8aea805946f931818a6893fa70"
+    },
+    {
+      "file": "asset-004-shocked-leap.png",
+      "bytes": 212423,
+      "sha256": "dd38893a5e165835c29c500f0d62e692bbabc2400826bf41f19fb7cc1dce7303"
+    },
+    {
+      "file": "asset-005-angry-stomp.png",
+      "bytes": 183259,
+      "sha256": "e0a29b2a49c9bd8a83f191187645edec79e4aaa9e5642fa13a4eb379a9f10d46"
+    },
+    {
+      "file": "asset-006-floor-cry.png",
+      "bytes": 201388,
+      "sha256": "db97170ea382ed228d267811a14dfa543aad1686818eb971659fb1cc40390450"
+    },
+    {
+      "file": "asset-007-peek-wink.png",
+      "bytes": 250935,
+      "sha256": "3fefdca3ed9cc004a4729f1423fb733e2210e1324f5010e37b3a1b5b804a5063"
+    },
+    {
+      "file": "asset-008-curl-love.png",
+      "bytes": 219343,
+      "sha256": "532420a4a47cf831e1c83f9b82e856639043438fb4e7221fccd07fc3f69b9126"
+    },
+    {
+      "file": "asset-009-cool-sit.png",
+      "bytes": 197915,
+      "sha256": "01c61e7992ed4deee5b33647bf7b5d862c9308375cb9343b6e1aa1624b10ead4"
+    }
+  ],
+  "status": "completed"
+}
