@@ -1,0 +1,6 @@
+# Local run cache, bytecode, and bulk downloaded PNGs (43.7 MB); sample-stickers-sheet.png is tracked
+runs/
+assets/
+__pycache__/
+*.pyc
+

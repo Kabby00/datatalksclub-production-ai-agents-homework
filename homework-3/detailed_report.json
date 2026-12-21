@@ -1,0 +1,2888 @@
+{
+  "run_id": "hw3-kittens-8x25",
+  "bucket": "homework-w3-bucket",
+  "region": "eu-north1",
+  "prefix": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25",
+  "platform": "gpu-h100-sxm",
+  "preset": "1gpu-16vcpu-200gb",
+  "worker_image": "docker.io/mnrozhkov/santa-worker:v0.1.0",
+  "limits": {
+    "budget_usd": 5.0,
+    "job_timeout": "1h",
+    "deadline_min": 90.0,
+    "min_acceptance": 0.5
+  },
+  "pricing": {
+    "spot_usd_per_hour": 2.015,
+    "on_demand_usd_per_hour": 4.5,
+    "judge_model": "google/gemma-3-27b-it",
+    "judge_usd_per_million": {
+      "input_per_m": 0.1,
+      "output_per_m": 0.3
+    },
+    "rate_date": "2026-12-21",
+    "spot_sku_id": "sku-e00ljkedv5qtbwhikuoct",
+    "spot_effective_time": "2026-12-21T15:36:00Z",
+    "spot_source": "nebius.billing.v1alpha1.SpotPriceService"
+  },
+  "costs": {
+    "total_gpu_seconds": 3778.04,
+    "total_gpu_hours": 1.0495,
+    "gpu_spot_usd": 2.1147,
+    "gpu_on_demand_usd": 4.7226,
+    "spot_saved_usd": 2.6079,
+    "judge_tokens_in": 120612,
+    "judge_tokens_out": 10081,
+    "judge_usd": 0.0151,
+    "total_cost_usd": 2.1297,
+    "cost_per_accepted_usd": 0.01555
+  },
+  "quality": {
+    "verdicts": {
+      "PASS": 137,
+      "RETRY": 63
+    },
+    "pass_rate_pct": 68.5,
+    "p50_draw_s": 0.741,
+    "p95_draw_s": 0.834
+  },
+  "resume_proof": {
+    "interrupted_group": "g01",
+    "interrupted_job_id": "aijob-e00kn3x8xbgvbe9fcp",
+    "resume_job_id": "aijob-e00nmya9fqr31fvhws",
+    "completed_before_interruption": [
+      "k01",
+      "k02",
+      "k03",
+      "k04",
+      "k05"
+    ],
+    "generated_on_resume": [
+      "k06",
+      "k07",
+      "k08",
+      "k09",
+      "k10",
+      "k11",
+      "k12",
+      "k13",
+      "k14",
+      "k15",
+      "k16",
+      "k17",
+      "k18",
+      "k19",
+      "k20",
+      "k21",
+      "k22",
+      "k23",
+      "k24",
+      "k25"
+    ],
+    "regenerated_ids": [],
+    "regenerated_count": 0,
+    "original_fingerprints_unchanged": true,
+    "before_resume_fingerprints": {
+      "k01": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01/cards/k01/illustration.png",
+        "sha256": "5055297c6c643a138953f16a1b5cf6ade8a182fc49ec30521ed606e1980be65a",
+        "last_modified": "2026-12-21T15:51:52+00:00",
+        "bytes": "252330"
+      },
+      "k02": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01/cards/k02/illustration.png",
+        "sha256": "9dda26bd0be4bab895e20f4cb9f2a74edc33caf609544c88ec99c97d3b04b138",
+        "last_modified": "2026-12-21T15:51:53+00:00",
+        "bytes": "259101"
+      },
+      "k03": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01/cards/k03/illustration.png",
+        "sha256": "a4477ff3735a7a0c9ef29c258e172976d2f092e3e6bdde2e540175e994728eea",
+        "last_modified": "2026-12-21T15:51:54+00:00",
+        "bytes": "195551"
+      },
+      "k04": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01/cards/k04/illustration.png",
+        "sha256": "43736edc9b38aedcfbc6a88e1dc4979ccc1490581a2bfa88f5d782c7962f801d",
+        "last_modified": "2026-12-21T15:51:55+00:00",
+        "bytes": "236629"
+      },
+      "k05": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01/cards/k05/illustration.png",
+        "sha256": "3522cdd65426fecbed52cbc1d8ea37ec2ed5845332b0f292ebc6dc5e07981292",
+        "last_modified": "2026-12-21T15:51:55+00:00",
+        "bytes": "228087"
+      }
+    }
+  },
+  "jobs": [
+    {
+      "label": "g01",
+      "job_id": "aijob-e00kn3x8xbgvbe9fcp",
+      "state": "CANCELLED",
+      "created_at": "2026-12-21T15:45:18.806514+00:00",
+      "finished_at": "2026-12-21T15:53:43.912884+00:00",
+      "elapsed_s": 505.106,
+      "startup_and_load_s": null,
+      "drawing_s": null,
+      "saved_pngs": 5,
+      "requested_orders": 25
+    },
+    {
+      "label": "g02",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "state": "COMPLETED",
+      "created_at": "2026-12-21T15:45:26.695488+00:00",
+      "finished_at": "2026-12-21T15:52:21.505536+00:00",
+      "elapsed_s": 414.81,
+      "startup_and_load_s": 389.231,
+      "drawing_s": 23.628,
+      "saved_pngs": 25,
+      "requested_orders": 25
+    },
+    {
+      "label": "g03",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "state": "COMPLETED",
+      "created_at": "2026-12-21T15:45:34.155551+00:00",
+      "finished_at": "2026-12-21T15:52:18.589028+00:00",
+      "elapsed_s": 404.433,
+      "startup_and_load_s": 378.585,
+      "drawing_s": 23.915,
+      "saved_pngs": 25,
+      "requested_orders": 25
+    },
+    {
+      "label": "g04",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "state": "COMPLETED",
+      "created_at": "2026-12-21T15:45:41.272723+00:00",
+      "finished_at": "2026-12-21T15:52:24.905070+00:00",
+      "elapsed_s": 403.632,
+      "startup_and_load_s": 377.878,
+      "drawing_s": 23.712,
+      "saved_pngs": 25,
+      "requested_orders": 25
+    },
+    {
+      "label": "g05",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "state": "COMPLETED",
+      "created_at": "2026-12-21T15:45:48.441485+00:00",
+      "finished_at": "2026-12-21T15:52:33.918387+00:00",
+      "elapsed_s": 405.477,
+      "startup_and_load_s": 379.722,
+      "drawing_s": 23.86,
+      "saved_pngs": 25,
+      "requested_orders": 25
+    },
+    {
+      "label": "g06",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "state": "COMPLETED",
+      "created_at": "2026-12-21T15:45:55.808330+00:00",
+      "finished_at": "2026-12-21T15:52:49.199484+00:00",
+      "elapsed_s": 413.391,
+      "startup_and_load_s": 387.426,
+      "drawing_s": 24.016,
+      "saved_pngs": 25,
+      "requested_orders": 25
+    },
+    {
+      "label": "g07",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "state": "COMPLETED",
+      "created_at": "2026-12-21T15:46:03.504214+00:00",
+      "finished_at": "2026-12-21T15:52:55.038001+00:00",
+      "elapsed_s": 411.534,
+      "startup_and_load_s": 385.65,
+      "drawing_s": 23.925,
+      "saved_pngs": 25,
+      "requested_orders": 25
+    },
+    {
+      "label": "g08",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "state": "COMPLETED",
+      "created_at": "2026-12-21T15:46:10.607620+00:00",
+      "finished_at": "2026-12-21T15:53:01.664356+00:00",
+      "elapsed_s": 411.057,
+      "startup_and_load_s": 385.139,
+      "drawing_s": 24.039,
+      "saved_pngs": 25,
+      "requested_orders": 25
+    },
+    {
+      "label": "g01-resume",
+      "job_id": "aijob-e00nmya9fqr31fvhws",
+      "state": "COMPLETED",
+      "created_at": "2026-12-21T15:54:02.322445+00:00",
+      "finished_at": "2026-12-21T16:00:50.926252+00:00",
+      "elapsed_s": 408.604,
+      "startup_and_load_s": 386.794,
+      "drawing_s": 20.005,
+      "saved_pngs": 20,
+      "requested_orders": 20
+    }
+  ],
+  "summary": {
+    "records": 200,
+    "completed_records": 200,
+    "outcome": "completed",
+    "job_ids": [
+      "aijob-e00kn3x8xbgvbe9fcp",
+      "aijob-e00r7w385d41c9vw66",
+      "aijob-e00b9z0t0gv9md4q2w",
+      "aijob-e00ts3pqhh9hp6r8w4",
+      "aijob-e00r8d1awqxvczpr3k",
+      "aijob-e00evc9a56eps6qwba",
+      "aijob-e00zz614vmb13871a3",
+      "aijob-e00j18qknrpm610wgy",
+      "aijob-e00nmya9fqr31fvhws"
+    ],
+    "peak_parallel_jobs": 8,
+    "actual_wall_min": 22.2,
+    "total_cost_usd": 2.1297,
+    "accepted_illustrations": 137,
+    "reviewed_illustrations": 200,
+    "completed_before_interruption": [
+      "k01",
+      "k02",
+      "k03",
+      "k04",
+      "k05"
+    ],
+    "generated_on_resume": [
+      "k06",
+      "k07",
+      "k08",
+      "k09",
+      "k10",
+      "k11",
+      "k12",
+      "k13",
+      "k14",
+      "k15",
+      "k16",
+      "k17",
+      "k18",
+      "k19",
+      "k20",
+      "k21",
+      "k22",
+      "k23",
+      "k24",
+      "k25"
+    ],
+    "regenerated_count": 0
+  },
+  "reviews": [
+    {
+      "id": "k01",
+      "name": "Emma",
+      "job_id": "aijob-e00kn3x8xbgvbe9fcp",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01/cards/k01/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 601,
+      "tokens_out": 26,
+      "image_sha256": "5055297c6c643a138953f16a1b5cf6ade8a182fc49ec30521ed606e1980be65a",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k02",
+      "name": "Lucas",
+      "job_id": "aijob-e00kn3x8xbgvbe9fcp",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01/cards/k02/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 603,
+      "tokens_out": 27,
+      "image_sha256": "9dda26bd0be4bab895e20f4cb9f2a74edc33caf609544c88ec99c97d3b04b138",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k03",
+      "name": "Noah",
+      "job_id": "aijob-e00kn3x8xbgvbe9fcp",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01/cards/k03/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 603,
+      "tokens_out": 26,
+      "image_sha256": "a4477ff3735a7a0c9ef29c258e172976d2f092e3e6bdde2e540175e994728eea",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k04",
+      "name": "Sofia",
+      "job_id": "aijob-e00kn3x8xbgvbe9fcp",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01/cards/k04/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 602,
+      "tokens_out": 113,
+      "image_sha256": "43736edc9b38aedcfbc6a88e1dc4979ccc1490581a2bfa88f5d782c7962f801d",
+      "reasons": [
+        "The illustration does not show a bright watercolor paint set palette (a paint set) as requested in the 'Must show' section.",
+        "The style is not flat cel-shaded as requested."
+      ],
+      "fix": "Revise the prompt to explicitly emphasize the watercolor paint set palette and request a flat cel-shaded style. For example: 'Die-cut kawaii kitten sticker illustration: ... happily holding a paintbrush *beside a prominent, bright watercolor paint set palette*. Flat cel-shaded vector illustration...'"
+    },
+    {
+      "id": "k05",
+      "name": "Mika",
+      "job_id": "aijob-e00kn3x8xbgvbe9fcp",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01/cards/k05/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 595,
+      "tokens_out": 27,
+      "image_sha256": "3522cdd65426fecbed52cbc1d8ea37ec2ed5845332b0f292ebc6dc5e07981292",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k06",
+      "name": "Aino",
+      "job_id": "aijob-e00nmya9fqr31fvhws",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01-resume/cards/k06/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 601,
+      "tokens_out": 27,
+      "image_sha256": "41bc3c05fa36d9a8ced38f6cba1b32245a8622a2c7fb427ac8a4a938fb75a507",
+      "reasons": [],
+      "fix": "The illustration fully satisfies the prompt's requirements."
+    },
+    {
+      "id": "k07",
+      "name": "Oliver",
+      "job_id": "aijob-e00nmya9fqr31fvhws",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01-resume/cards/k07/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 605,
+      "tokens_out": 26,
+      "image_sha256": "89c10e7d1f0a64265cfc86927c6583b6e07d3b3d8569f2c52fef5fbe3b49f1ba",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k08",
+      "name": "Freya",
+      "job_id": "aijob-e00nmya9fqr31fvhws",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01-resume/cards/k08/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 596,
+      "tokens_out": 27,
+      "image_sha256": "8ab1678bd9cf25e6ee1991cbaa4bf5185e66683688a174e0a8439333c43a7bb4",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k09",
+      "name": "Leo",
+      "job_id": "aijob-e00nmya9fqr31fvhws",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01-resume/cards/k09/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 595,
+      "tokens_out": 46,
+      "image_sha256": "2a9e9aeb05ade67d1acfad7611fe5f62f025ca90475b133eaf18e14d43a763de",
+      "reasons": [],
+      "fix": "The illustration perfectly matches the brief. All 'Must show' elements are present, and none of the 'Must not show' elements are included."
+    },
+    {
+      "id": "k10",
+      "name": "Isla",
+      "job_id": "aijob-e00nmya9fqr31fvhws",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01-resume/cards/k10/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 604,
+      "tokens_out": 26,
+      "image_sha256": "ac9b8a501914bc423e0ad3e95a2f8e5271250ab66274002e5abd852356a4180e",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k11",
+      "name": "Hugo",
+      "job_id": "aijob-e00nmya9fqr31fvhws",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01-resume/cards/k11/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 599,
+      "tokens_out": 27,
+      "image_sha256": "ec0f9960dae87eab4ccdd500aa72b791fe6bfaeeed6753c1bf1950ff7b06f673",
+      "reasons": [],
+      "fix": "The illustration fully meets the requirements of the prompt."
+    },
+    {
+      "id": "k12",
+      "name": "Vera",
+      "job_id": "aijob-e00nmya9fqr31fvhws",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01-resume/cards/k12/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 597,
+      "tokens_out": 27,
+      "image_sha256": "5aec3a50fc32c8398e2627af7091e98212a1af45ca49d95f4a656e9c09c3320c",
+      "reasons": [],
+      "fix": "The illustration fully meets the requirements of the prompt."
+    },
+    {
+      "id": "k13",
+      "name": "Nils",
+      "job_id": "aijob-e00nmya9fqr31fvhws",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01-resume/cards/k13/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 610,
+      "tokens_out": 26,
+      "image_sha256": "4c376db0480c4d7e840aa3122008ce5a657f206e930a3f427165e390ec7f8f97",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k14",
+      "name": "Astrid",
+      "job_id": "aijob-e00nmya9fqr31fvhws",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01-resume/cards/k14/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 602,
+      "tokens_out": 27,
+      "image_sha256": "4c6b054d1c74e4f38a912a69de51866a815d7c17a240946fb14034f3196395a6",
+      "reasons": [],
+      "fix": "The illustration fully satisfies the prompt's requirements."
+    },
+    {
+      "id": "k15",
+      "name": "Erik",
+      "job_id": "aijob-e00nmya9fqr31fvhws",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01-resume/cards/k15/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 595,
+      "tokens_out": 26,
+      "image_sha256": "2e92fdf64b5e77e97195d586f6fbb829a40e1ddc3a9a46c3c00c441e6357eeeb",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k16",
+      "name": "Linnea",
+      "job_id": "aijob-e00nmya9fqr31fvhws",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01-resume/cards/k16/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 604,
+      "tokens_out": 26,
+      "image_sha256": "6c2cb46afbfa5684db7675d559d548097d1f84c8bdc8299dc68f15bfa0019f68",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k17",
+      "name": "Oscar",
+      "job_id": "aijob-e00nmya9fqr31fvhws",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01-resume/cards/k17/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 608,
+      "tokens_out": 26,
+      "image_sha256": "860fe1abe287cb52599f1969dcda8696dfb3c71f4215d122bc4a250c95b760dc",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k18",
+      "name": "Saga",
+      "job_id": "aijob-e00nmya9fqr31fvhws",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01-resume/cards/k18/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 599,
+      "tokens_out": 26,
+      "image_sha256": "6bc81ef5d3188ae2ab98871950a6a475125c2a571f326172ce49b3926486c990",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k19",
+      "name": "Viktor",
+      "job_id": "aijob-e00nmya9fqr31fvhws",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01-resume/cards/k19/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 610,
+      "tokens_out": 118,
+      "image_sha256": "58bff8e01982eda62f3baf77064e1c146edc802d2c23dddb4729d020dbed0c75",
+      "reasons": [
+        "The science kit is only represented by a single test tube. The prompt requests a 'colorful science kit with test tubes and magnifying glass'.",
+        "The goggles are not safety goggles, they are more like large round glasses.",
+        "The background is not solid white."
+      ],
+      "fix": "Revise the prompt to emphasize the need for multiple elements in the science kit (test tubes, beakers, magnifying glass) and to specifically request safety goggles. Add 'solid pure white background' to the prompt to ensure a clean background."
+    },
+    {
+      "id": "k20",
+      "name": "Elsa",
+      "job_id": "aijob-e00nmya9fqr31fvhws",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01-resume/cards/k20/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 602,
+      "tokens_out": 101,
+      "image_sha256": "a39ae75bef0e9bd3e6188aeb805e7670ac62d9b7dc7ecbd09ff19b1195c9524f",
+      "reasons": [
+        "The illustration does not show a cute pastel wooden toy kitchen. It shows a pot, but not a kitchen.",
+        "The kitten is stirring a pot, but the prompt specifies stirring *at* a kitchen."
+      ],
+      "fix": "Revise the prompt to explicitly include the pastel wooden toy kitchen as a prominent element in the scene.  Specifically, add 'The kitten is stirring in a pot *on* a cute pastel wooden toy kitchen.'"
+    },
+    {
+      "id": "k21",
+      "name": "Bjorn",
+      "job_id": "aijob-e00nmya9fqr31fvhws",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01-resume/cards/k21/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 608,
+      "tokens_out": 92,
+      "image_sha256": "e3ac02cb2ce59107ede91e13920befcc0927872884ea3f92d78edf59f068b10d",
+      "reasons": [
+        "The kite is present, but it is not a 'bright diamond kite with a ribbon tail'. It's a more traditional kite shape.",
+        "There is an extra tail element floating near the kitten that isn't described in the prompt."
+      ],
+      "fix": "Revise the prompt to specifically request a traditional kite shape instead of a diamond kite. Remove the extra tail element from the prompt."
+    },
+    {
+      "id": "k22",
+      "name": "Maja",
+      "job_id": "aijob-e00nmya9fqr31fvhws",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01-resume/cards/k22/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 605,
+      "tokens_out": 26,
+      "image_sha256": "52a3f2c8c73f1e4634c9518e786431ed1fcfb6de89dd89ddcc1f4ce6c8e4ba92",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k23",
+      "name": "Arvid",
+      "job_id": "aijob-e00nmya9fqr31fvhws",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01-resume/cards/k23/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 599,
+      "tokens_out": 27,
+      "image_sha256": "a7cd5a07eade3d0ea0e9a816f163acabbcd53a198771ae2929a6d72d6c22f652",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k24",
+      "name": "Alma",
+      "job_id": "aijob-e00nmya9fqr31fvhws",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01-resume/cards/k24/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 601,
+      "tokens_out": 27,
+      "image_sha256": "fcf49e25104c279e6e3b61557444c76fa041c1ef2c977310971da23839fbe985",
+      "reasons": [],
+      "fix": "The illustration fully meets the requirements of the prompt."
+    },
+    {
+      "id": "k25",
+      "name": "Will",
+      "job_id": "aijob-e00nmya9fqr31fvhws",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g01-resume/cards/k25/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 600,
+      "tokens_out": 27,
+      "image_sha256": "6c15ad6bf2260c067a8906fc69ab383db0fcf82b04c6ad3c3b420b3c4d7958f3",
+      "reasons": [],
+      "fix": "The illustration fully meets the requirements of the prompt."
+    },
+    {
+      "id": "k26",
+      "name": "Kara",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k26/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 595,
+      "tokens_out": 98,
+      "image_sha256": "3d7533802d476562cbe4556e278dda3f7a863e003aef79a021e478490cbc7fd1",
+      "reasons": [
+        "The illustration does not show the miniature toy horses (Horse toys) as requested in the 'Must show' section of the brief.",
+        "The style is not flat cel-shaded, it has gradients and highlights."
+      ],
+      "fix": "Revise the prompt to explicitly request the inclusion of miniature toy horses alongside the kitten. Add 'flat cel-shading' to the prompt to ensure a simpler, non-gradient style."
+    },
+    {
+      "id": "k27",
+      "name": "Kate",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k27/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 597,
+      "tokens_out": 27,
+      "image_sha256": "7b899b8172ecf930946f779ee0e8579dd3a49a2c9dacc01f12b849bc66653585",
+      "reasons": [],
+      "fix": "The illustration fully meets the requirements of the prompt."
+    },
+    {
+      "id": "k28",
+      "name": "Uma",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k28/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 602,
+      "tokens_out": 26,
+      "image_sha256": "848078d12d1f59689a725caa4414232218345ca91c690f1c8087270e5bd0e22d",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k29",
+      "name": "Adam",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k29/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 601,
+      "tokens_out": 26,
+      "image_sha256": "11b9d37ddd51aca722302122d16698caa25a496202caa402ffafc40a1be7dbdc",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k30",
+      "name": "Leo",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k30/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 609,
+      "tokens_out": 26,
+      "image_sha256": "ed4e9b29dcaa54f06784c04398ba6b7033ac1a075e25a590d37f5ec215066363",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k31",
+      "name": "Victor",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k31/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 598,
+      "tokens_out": 26,
+      "image_sha256": "b1734065214c4226e45caf00037f8ca1c8c75f3dd2d968df51cb8ff7ce80a693",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k32",
+      "name": "Leo",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k32/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 611,
+      "tokens_out": 27,
+      "image_sha256": "fd309ebc804dadc8b70691cf623fe32c1b35b5fa88a58226936f575371273619",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k33",
+      "name": "Uma",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k33/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 605,
+      "tokens_out": 26,
+      "image_sha256": "430334534807503fb9d22e4fb22e1df6a6caafb36c5f1a623791874252120330",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k34",
+      "name": "Xara",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k34/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 609,
+      "tokens_out": 27,
+      "image_sha256": "4c376db0480c4d7e840aa3122008ce5a657f206e930a3f427165e390ec7f8f97",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k35",
+      "name": "Ian",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k35/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 608,
+      "tokens_out": 94,
+      "image_sha256": "1e23207993c5c95bcdb8c05fd88259442f814a6cf52165f30198fdcb8e360610",
+      "reasons": [
+        "The illustration does not show colorful paper sewing patterns with a pincushion and ribbon (patterns).",
+        "The illustration does not show the kitten spreading out the patterns."
+      ],
+      "fix": "Add colorful paper sewing patterns, a pincushion, and ribbon around the kitten, and pose the kitten as if it is interacting with them (e.g., pawing at them, looking at them curiously)."
+    },
+    {
+      "id": "k36",
+      "name": "Yuki",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k36/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 605,
+      "tokens_out": 86,
+      "image_sha256": "05c0b5c9e5dfe8efb92c0ed38873f93e68fdd922d7516f73b227eac97381f894",
+      "reasons": [
+        "The illustration does not show colorful spools of 3D printer filament (filament).",
+        "There is a signature in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state the kitten is interacting with colorful spools of 3D printer filament. Add 'no signatures' to the 'Must not show' section of the prompt."
+    },
+    {
+      "id": "k37",
+      "name": "Paul",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k37/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 602,
+      "tokens_out": 26,
+      "image_sha256": "5055297c6c643a138953f16a1b5cf6ade8a182fc49ec30521ed606e1980be65a",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k38",
+      "name": "Isla",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k38/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 606,
+      "tokens_out": 26,
+      "image_sha256": "5e483da46951797cb8db8bd45338ee735296c96aa7910091bb837ff44dc86d67",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k39",
+      "name": "Owen",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k39/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 609,
+      "tokens_out": 200,
+      "image_sha256": "e5538eb2bfb41b96172b162777b44073cc418f09eab41a113077c3ab4e80a28d",
+      "reasons": [
+        "The kitten is making a paper airplane, not paper stars.",
+        "The craft supplies are not clearly visible - only scissors and a partially visible paper airplane are present. Glue and additional paper craft supplies are missing."
+      ],
+      "fix": "Revise the prompt to specifically request the kitten making paper stars, and to ensure glue and a variety of colorful paper craft supplies are clearly visible around the kitten. For example: 'Die-cut kawaii chibi sticker of a cute little orange tabby kitten with big round amber eyes, white paws, and a small red collar with a gold bell, cheerfully making paper stars with colorful craft scissors, glue, and a variety of colorful paper craft supplies scattered around, bold clean dark outline, thick white sticker border, flat cel-shaded vector illustration, full body, centered composition, solid pure white background, no humans, no human faces, no text, no letters, no signatures, no logos, no brand names.'"
+    },
+    {
+      "id": "k40",
+      "name": "Peter",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k40/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 595,
+      "tokens_out": 27,
+      "image_sha256": "2a9e9aeb05ade67d1acfad7611fe5f62f025ca90475b133eaf18e14d43a763de",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k41",
+      "name": "Uma",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k41/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 611,
+      "tokens_out": 27,
+      "image_sha256": "fd309ebc804dadc8b70691cf623fe32c1b35b5fa88a58226936f575371273619",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k42",
+      "name": "Seth",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k42/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 607,
+      "tokens_out": 27,
+      "image_sha256": "f8e21baa848ec1d22caa455e675360ba0e74e605d649c21d3998792dd92bbe79",
+      "reasons": [],
+      "fix": "The illustration fully meets the requirements of the prompt."
+    },
+    {
+      "id": "k43",
+      "name": "Xara",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k43/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 602,
+      "tokens_out": 26,
+      "image_sha256": "848078d12d1f59689a725caa4414232218345ca91c690f1c8087270e5bd0e22d",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k44",
+      "name": "Owen",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k44/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 601,
+      "tokens_out": 27,
+      "image_sha256": "4c6b054d1c74e4f38a912a69de51866a815d7c17a240946fb14034f3196395a6",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k45",
+      "name": "Sam",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k45/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 602,
+      "tokens_out": 26,
+      "image_sha256": "848078d12d1f59689a725caa4414232218345ca91c690f1c8087270e5bd0e22d",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k46",
+      "name": "Alice",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k46/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 597,
+      "tokens_out": 26,
+      "image_sha256": "3daa76309535cecf76316a378cdb213ce885decd1aece1b718bd5fb21bca2594",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k47",
+      "name": "Fiona",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k47/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 600,
+      "tokens_out": 27,
+      "image_sha256": "4c0658373dcab835f671650dfc79762d16afbb3b16eaf35b5650060d6dbdbe34",
+      "reasons": [],
+      "fix": "The illustration fully meets the requirements of the prompt."
+    },
+    {
+      "id": "k48",
+      "name": "Frank",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k48/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 605,
+      "tokens_out": 73,
+      "image_sha256": "201979d3de8754c2640d025c6a8fc93d20679638c83dbd156bdee00ea413eb50",
+      "reasons": [
+        "The kitten is not spinning a hula hoop around its waist.",
+        "The hula hoop is missing."
+      ],
+      "fix": "Add a bright striped hula hoop around the kitten's waist.  Specifically request the kitten is *spinning* the hula hoop to ensure the action is depicted."
+    },
+    {
+      "id": "k49",
+      "name": "Tina",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k49/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 603,
+      "tokens_out": 85,
+      "image_sha256": "10169a6a4529d7265de3b352d06e072190e3d006d190b05184b475b4c9ebca6e",
+      "reasons": [
+        "The sleeping bag is not quilted.",
+        "The sleeping bag does not appear to be a camping sleeping bag.",
+        "The background is not solid white."
+      ],
+      "fix": "Revise the prompt to emphasize the quilted texture of the sleeping bag and specify a camping-style sleeping bag. Add 'solid pure white background' to the prompt to ensure a white background."
+    },
+    {
+      "id": "k50",
+      "name": "Uma",
+      "job_id": "aijob-e00r7w385d41c9vw66",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g02/cards/k50/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 603,
+      "tokens_out": 83,
+      "image_sha256": "10169a6a4529d7265de3b352d06e072190e3d006d190b05184b475b4c9ebca6e",
+      "reasons": [
+        "The sleeping bag is not quilted.",
+        "The sleeping bag does not appear to be a camping sleeping bag.",
+        "The background is not solid white."
+      ],
+      "fix": "Revise the prompt to specifically emphasize the quilted texture of the sleeping bag and its camping style. Add 'solid pure white background' to the prompt to ensure the background is correct."
+    },
+    {
+      "id": "k51",
+      "name": "Quinn",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k51/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 602,
+      "tokens_out": 26,
+      "image_sha256": "5055297c6c643a138953f16a1b5cf6ade8a182fc49ec30521ed606e1980be65a",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k52",
+      "name": "Alex",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k52/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 598,
+      "tokens_out": 27,
+      "image_sha256": "d8511a3d36d9b3d734430429206401754a9fd6e4f49c06e4ef5e083c7424d690",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k53",
+      "name": "Tina",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k53/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 614,
+      "tokens_out": 74,
+      "image_sha256": "26472dc256351a817090150d4d855f7b9128bc1602d9de402002e9eb22304924",
+      "reasons": [
+        "The illustration does not show colorful baking bowls and measuring cups, only a whisk.",
+        "The illustration does not have a thick white sticker border."
+      ],
+      "fix": "Revise the prompt to explicitly request colorful baking bowls and measuring cups alongside the whisk. Add 'thick white sticker border' to the prompt."
+    },
+    {
+      "id": "k54",
+      "name": "Noah",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k54/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 595,
+      "tokens_out": 27,
+      "image_sha256": "3522cdd65426fecbed52cbc1d8ea37ec2ed5845332b0f292ebc6dc5e07981292",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k55",
+      "name": "Adam",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k55/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 607,
+      "tokens_out": 77,
+      "image_sha256": "b0b411bac74dd67087a2ab98c63218b1f0b50499f81985226d1bf688dd294eb3",
+      "reasons": [
+        "The illustration shows a kitten *as* a unicorn, not hugging a unicorn plushie.",
+        "The kitten is not orange tabby, it is orange and white."
+      ],
+      "fix": "Revise the prompt to explicitly state the kitten is hugging a separate unicorn plushie. Specify the kitten's coloring as orange tabby."
+    },
+    {
+      "id": "k56",
+      "name": "Xara",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k56/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 595,
+      "tokens_out": 68,
+      "image_sha256": "520500277178d5579cd494fb4dfccaf980945df9e3606450703658922d0d2ae1",
+      "reasons": [
+        "The illustration does not show cute colorful toy dinosaurs (Dinosaurs) as requested in the 'Must show' section of the brief."
+      ],
+      "fix": "Add cute colorful toy dinosaurs around the kitten.  Specifically mention 'toy dinosaurs' in the prompt to avoid any ambiguity."
+    },
+    {
+      "id": "k57",
+      "name": "Xander",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k57/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 604,
+      "tokens_out": 26,
+      "image_sha256": "49b289c2f1fbbd9aa416ed665a6e21aa27ee6371fedd57c29e2bf1b530640bc1",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k58",
+      "name": "Tina",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k58/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 601,
+      "tokens_out": 27,
+      "image_sha256": "ef95a03dccca2bc076e2f35fc6979af370128369e4e316736f860396aa852fa1",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k59",
+      "name": "Zoe",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k59/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 607,
+      "tokens_out": 27,
+      "image_sha256": "f8e21baa848ec1d22caa455e675360ba0e74e605d649c21d3998792dd92bbe79",
+      "reasons": [],
+      "fix": "The illustration fully meets the requirements of the prompt."
+    },
+    {
+      "id": "k60",
+      "name": "Iris",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k60/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 602,
+      "tokens_out": 179,
+      "image_sha256": "60ea4153ddc12c42b00ecdcdfda9f458ba1168c1093b4a10b48583f5162b5363",
+      "reasons": [
+        "The kitten is holding a remote controller, not flying a quadcopter drone as requested.",
+        "The style is not flat cel-shaded, it has gradients and highlights."
+      ],
+      "fix": "Revise the prompt to specifically request the kitten *flying* a miniature quadcopter drone, and emphasize the need for a flat, cel-shaded vector illustration style.  For example: 'Die-cut kawaii chibi sticker of a cute little orange tabby kitten with big round amber eyes, white paws, and a small red collar with a gold bell, *flying* a cute miniature quadcopter drone, bold clean dark outline, *flat cel-shaded* vector illustration, full body, centered composition, solid pure white background, no humans, no human faces, no text, no letters, no signatures, no logos, no brand names.'"
+    },
+    {
+      "id": "k61",
+      "name": "Frank",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k61/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 596,
+      "tokens_out": 27,
+      "image_sha256": "20fc11c8d302fd580dafc6ceeb1f84a276b33fa871d0636d1c38456e767d2586",
+      "reasons": [],
+      "fix": "The illustration fully meets the requirements of the prompt."
+    },
+    {
+      "id": "k62",
+      "name": "Ethan",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k62/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 594,
+      "tokens_out": 27,
+      "image_sha256": "2e92fdf64b5e77e97195d586f6fbb829a40e1ddc3a9a46c3c00c441e6357eeeb",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k63",
+      "name": "Zara",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k63/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 613,
+      "tokens_out": 226,
+      "image_sha256": "2c6bacac0c932ebaf79727f8150c46de1c3905a0f6588b034b390dd33f78bcc8",
+      "reasons": [
+        "The background is not solid pure white.",
+        "There are musical notes visible, which could be interpreted as 'text' or 'letters' and are prohibited by the brief.",
+        "The style is not flat cel-shaded, it has gradients and highlights."
+      ],
+      "fix": "Revise the prompt to explicitly state 'solid white background', 'no musical notes', and 'flat cel-shading'. Consider adding 'simple shading' to the prompt to avoid gradients. For example: 'Die-cut kawaii kitten sticker illustration: Die-cut kawaii chibi sticker of a cute little orange tabby kitten with big round amber eyes, white paws, and a small red collar with a gold bell, joyfully playing surrounded by a little guitar, tambourine, and xylophone musical instruments, bold clean dark outline, thick white sticker border, flat cel-shaded vector illustration, simple shading, full body, centered composition, solid pure white background, no humans, no human faces, no text, no letters, no signatures, no logos, no brand names, no musical notes.'"
+    },
+    {
+      "id": "k64",
+      "name": "Daisy",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k64/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 601,
+      "tokens_out": 27,
+      "image_sha256": "998e166d103842785f605d72544b24540c7490405f7cd235de9e7f49fdae404f",
+      "reasons": [],
+      "fix": "The illustration fully meets the requirements of the prompt."
+    },
+    {
+      "id": "k65",
+      "name": "Kate",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k65/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 599,
+      "tokens_out": 71,
+      "image_sha256": "d65b1057f0f3bc07cfcebebc7fa96506d0a1ce17ef5c00169d6f301cb48ac09f",
+      "reasons": [
+        "The kitten is not wearing dance shoes.",
+        "The sticker border is not thick and white."
+      ],
+      "fix": "Revise the prompt to explicitly state the kitten *must* be wearing visible dance shoes. Add 'thick white sticker border' to the prompt to ensure it's included."
+    },
+    {
+      "id": "k66",
+      "name": "Nora",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k66/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 601,
+      "tokens_out": 26,
+      "image_sha256": "4c6b054d1c74e4f38a912a69de51866a815d7c17a240946fb14034f3196395a6",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k67",
+      "name": "Xander",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k67/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 609,
+      "tokens_out": 27,
+      "image_sha256": "4c376db0480c4d7e840aa3122008ce5a657f206e930a3f427165e390ec7f8f97",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k68",
+      "name": "Mia",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k68/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 608,
+      "tokens_out": 73,
+      "image_sha256": "0039870596acaf4fd01d05d5b5cf34d3644b7d9faef3cd1fc2d9ac1a5b7e40a6",
+      "reasons": [
+        "The music player does not have floating musical notes.",
+        "The background is not solid white."
+      ],
+      "fix": "Revise the prompt to explicitly state 'floating musical notes around the music player' and 'a solid pure white background'. Consider adding 'cel-shaded' to emphasize the desired style."
+    },
+    {
+      "id": "k69",
+      "name": "Peter",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k69/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 606,
+      "tokens_out": 26,
+      "image_sha256": "8b77af3cf95c36bc5580791af892b6c4c15979b2c2e9a8ac80f3913a73626018",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k70",
+      "name": "Brooke",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k70/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 608,
+      "tokens_out": 132,
+      "image_sha256": "30956f0e5362c6d906522504ddde641d1225313e47e55091704545dbae3ccdb5",
+      "reasons": [
+        "The background is deep blue, not solid pure white as requested.",
+        "The star chart is present, but it's a background element rather than a 'featured gift' the kitten is interacting with (unrolling/gazing at).",
+        "The sticker border is thin and not 'thick' as requested."
+      ],
+      "fix": "Revise the prompt to explicitly state 'solid pure white background' and 'the kitten is gazing at a deep-blue starry constellation star chart map that is being unrolled in front of it'. Also, add 'thick white sticker border' to the prompt."
+    },
+    {
+      "id": "k71",
+      "name": "Hannah",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k71/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 612,
+      "tokens_out": 26,
+      "image_sha256": "edcad6551383eba5d8d66f14a1f3baf2fc6d14e36c8776edc56c19288fb3b68e",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k72",
+      "name": "Seth",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k72/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 612,
+      "tokens_out": 26,
+      "image_sha256": "edcad6551383eba5d8d66f14a1f3baf2fc6d14e36c8776edc56c19288fb3b68e",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k73",
+      "name": "Mia",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k73/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 602,
+      "tokens_out": 26,
+      "image_sha256": "848078d12d1f59689a725caa4414232218345ca91c690f1c8087270e5bd0e22d",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k74",
+      "name": "Henry",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k74/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 600,
+      "tokens_out": 26,
+      "image_sha256": "a60222dc090f6351f6326945d6ab38262d9b97d8a261d74e7f141f6a2724ffc1",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k75",
+      "name": "Noah",
+      "job_id": "aijob-e00b9z0t0gv9md4q2w",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g03/cards/k75/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 609,
+      "tokens_out": 26,
+      "image_sha256": "90d301315b495dd123a8d03a8d073b8fffa6b3e3a8ddcdcd31037d9fc0e1e500",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k76",
+      "name": "Seth",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k76/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 601,
+      "tokens_out": 112,
+      "image_sha256": "43736edc9b38aedcfbc6a88e1dc4979ccc1490581a2bfa88f5d782c7962f801d",
+      "reasons": [
+        "The prompt requests a watercolor paint set palette, but the illustration only shows a paintbrush.",
+        "The prompt requests a red collar, but the collar in the illustration is gold."
+      ],
+      "fix": "Revise the prompt to specifically request a watercolor paint set palette alongside the paintbrush, and change the collar color to red. For example: 'Die-cut kawaii kitten sticker illustration: ... happily holding a paintbrush beside a bright watercolor paint set palette, and wearing a small red collar with a gold bell...'"
+    },
+    {
+      "id": "k77",
+      "name": "Iris",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k77/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 610,
+      "tokens_out": 104,
+      "image_sha256": "4a797f117ab5d53340b56bf3f7747ba5e5a2092a25985dadfe1d71700a67910d",
+      "reasons": [
+        "The illustration shows a smartphone and coins, but not a smartwatch, mini tablet, and neat tech gadgets as requested.",
+        "The style is not flat cel-shaded, it has gradients and highlights.",
+        "The kitten's eyes are not amber."
+      ],
+      "fix": "Revise the prompt to specifically request a smartwatch and mini tablet alongside the smartphone. Add 'flat cel-shaded' to the style description. Specify 'amber' eyes for the kitten."
+    },
+    {
+      "id": "k78",
+      "name": "Mia",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k78/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 603,
+      "tokens_out": 27,
+      "image_sha256": "f6c607c877c6a418331d0f674e128d0d456c483d7bcd49110e5b6ff1266f9e9c",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k79",
+      "name": "Paul",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k79/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 604,
+      "tokens_out": 26,
+      "image_sha256": "89c10e7d1f0a64265cfc86927c6583b6e07d3b3d8569f2c52fef5fbe3b49f1ba",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k80",
+      "name": "Emma",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k80/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 600,
+      "tokens_out": 26,
+      "image_sha256": "6c15ad6bf2260c067a8906fc69ab383db0fcf82b04c6ad3c3b420b3c4d7958f3",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k81",
+      "name": "Riley",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k81/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 601,
+      "tokens_out": 26,
+      "image_sha256": "39d6ff74ccf555c72e7dd475bb280201db1279500856ab0e74324b430c232ae0",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k82",
+      "name": "Eva",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k82/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 604,
+      "tokens_out": 26,
+      "image_sha256": "49b289c2f1fbbd9aa416ed665a6e21aa27ee6371fedd57c29e2bf1b530640bc1",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k83",
+      "name": "Henry",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k83/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 613,
+      "tokens_out": 26,
+      "image_sha256": "83763c71ca711878f34410b62239d16dbbb89cb4d01e6f9bd3847d940f8dceb2",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k84",
+      "name": "Yara",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k84/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 598,
+      "tokens_out": 26,
+      "image_sha256": "b1734065214c4226e45caf00037f8ca1c8c75f3dd2d968df51cb8ff7ce80a693",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k85",
+      "name": "Kara",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k85/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 594,
+      "tokens_out": 27,
+      "image_sha256": "bf78cbead10d47a5bf4e8e6358f9bc0038498d88722232b78ae9224f1a78cd05",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k86",
+      "name": "Zoe",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k86/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 608,
+      "tokens_out": 128,
+      "image_sha256": "30956f0e5362c6d906522504ddde641d1225313e47e55091704545dbae3ccdb5",
+      "reasons": [
+        "The background is deep blue, not solid pure white as requested.",
+        "The star chart is present, but it's a background element rather than a 'featured gift' the kitten is interacting with (unrolling/gazing at).",
+        "The sticker border is thin and not 'thick' as requested."
+      ],
+      "fix": "Revise the prompt to explicitly state 'solid pure white background' and 'the kitten is gazing at a deep-blue starry constellation star chart map that is being unrolled'. Also, add 'thick white sticker border' to the prompt."
+    },
+    {
+      "id": "k87",
+      "name": "Alex",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k87/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 605,
+      "tokens_out": 26,
+      "image_sha256": "430334534807503fb9d22e4fb22e1df6a6caafb36c5f1a623791874252120330",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k88",
+      "name": "Quinn",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k88/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 596,
+      "tokens_out": 27,
+      "image_sha256": "20fc11c8d302fd580dafc6ceeb1f84a276b33fa871d0636d1c38456e767d2586",
+      "reasons": [],
+      "fix": "The illustration fully meets the requirements of the prompt."
+    },
+    {
+      "id": "k89",
+      "name": "Tara",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k89/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 600,
+      "tokens_out": 95,
+      "image_sha256": "911fa979e7d508d7e8faca833bea56f117c7e03d266a36f0e3ccd56a56b415f7",
+      "reasons": [
+        "The illustration does not show a pair of colorful booming stereo speakers (speakers). It shows headphones instead.",
+        "The kitten is wearing a blue collar with a gold bell, but the prompt specifies a red collar."
+      ],
+      "fix": "Revise the prompt to explicitly request headphones instead of speakers, or regenerate the image ensuring the presence of colorful stereo speakers alongside the kitten. Also, change the collar color to red."
+    },
+    {
+      "id": "k90",
+      "name": "Gina",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k90/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 604,
+      "tokens_out": 79,
+      "image_sha256": "26ca829d27b15320395a34a89c550949635a55ba18c5c5fc5292c1ab902c981e",
+      "reasons": [
+        "The karaoke machine speaker is not colorful and is barely visible.",
+        "The kitten's collar does not have a gold bell."
+      ],
+      "fix": "Revise the prompt to emphasize the need for a vibrant, clearly visible karaoke machine speaker with multiple colors. Add 'clearly visible gold bell' to the kitten's collar description."
+    },
+    {
+      "id": "k91",
+      "name": "Ian",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k91/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 609,
+      "tokens_out": 27,
+      "image_sha256": "4c376db0480c4d7e840aa3122008ce5a657f206e930a3f427165e390ec7f8f97",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k92",
+      "name": "Hugo",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k92/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 608,
+      "tokens_out": 126,
+      "image_sha256": "30956f0e5362c6d906522504ddde641d1225313e47e55091704545dbae3ccdb5",
+      "reasons": [
+        "The background is deep blue, not solid pure white as requested.",
+        "The star chart is present, but it's a background element rather than a 'featured gift' the kitten is interacting with (unrolling/gazing at).",
+        "The sticker border is thin and not 'thick' as requested."
+      ],
+      "fix": "Revise the prompt to explicitly state 'solid pure white background' and 'the kitten is unrolling and gazing at a deep-blue starry constellation star chart map'. Also, add 'thick white sticker border' to the prompt."
+    },
+    {
+      "id": "k93",
+      "name": "Charlie",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k93/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 604,
+      "tokens_out": 146,
+      "image_sha256": "8ea0bcc272a2b6cfdc445c841f20849dcf2c63761c5b3e020b3968672f60442f",
+      "reasons": [
+        "The horse stable playset is not clearly visible; it's a very small, partially obscured element and doesn't feel like a 'featured gift'. It's more of a prop than a focal point.",
+        "The style is not flat cel-shaded, it has gradients and highlights."
+      ],
+      "fix": "Revise the prompt to emphasize the horse stable playset as a prominent element in the composition. Specifically request a more flat, cel-shaded style with minimal gradients.  For example: '...happily interacting with a charming miniature wooden horse stable playset, which should be a significant part of the image. Flat cel-shaded vector illustration...'"
+    },
+    {
+      "id": "k94",
+      "name": "Leo",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k94/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 609,
+      "tokens_out": 26,
+      "image_sha256": "4c376db0480c4d7e840aa3122008ce5a657f206e930a3f427165e390ec7f8f97",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k95",
+      "name": "Xara",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k95/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 606,
+      "tokens_out": 129,
+      "image_sha256": "ef0d8c2ecb7aa3bff1cb5fc03b9d946b47dc403eb8cc965477052a71fb4e1ff3",
+      "reasons": [
+        "The background is not solid pure white.",
+        "The sticker border is not thick white.",
+        "The camping gear is not clearly visible; it's a small, indistinct object under the kitten.",
+        "The illustration is not flat cel-shaded."
+      ],
+      "fix": "Revise the prompt to explicitly state 'flat cel-shading, thick white sticker border, solid pure white background'.  Also, emphasize the camping gear should be more prominent and clearly defined. For example: 'prominently displayed camping gear including a tent, a cooking pot, and a rolled camp mat'."
+    },
+    {
+      "id": "k96",
+      "name": "Henry",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k96/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 613,
+      "tokens_out": 27,
+      "image_sha256": "1c8fc7fa8c5f75f3a0c72d87a7d166b24d686a9d5ab33f642da36c088ede60ed",
+      "reasons": [],
+      "fix": "The illustration fully meets the requirements of the prompt."
+    },
+    {
+      "id": "k97",
+      "name": "Ian",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k97/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 602,
+      "tokens_out": 26,
+      "image_sha256": "5055297c6c643a138953f16a1b5cf6ade8a182fc49ec30521ed606e1980be65a",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k98",
+      "name": "Caleb",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k98/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 609,
+      "tokens_out": 101,
+      "image_sha256": "e5538eb2bfb41b96172b162777b44073cc418f09eab41a113077c3ab4e80a28d",
+      "reasons": [
+        "The kitten is making a paper airplane, not paper stars.",
+        "The craft supplies are not clearly visible - only scissors and a partially visible paper airplane are present. Glue and additional paper craft supplies are missing."
+      ],
+      "fix": "Revise the prompt to specifically request the kitten making paper stars, and to include visible glue and a variety of colorful paper craft supplies around the kitten. Emphasize the 'craft supplies' aspect more strongly."
+    },
+    {
+      "id": "k99",
+      "name": "Brooke",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k99/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 608,
+      "tokens_out": 27,
+      "image_sha256": "c8d423b8a454647cdb4b6c0d5f0b274c8c0219998de15a92d6187371d1fcf9c7",
+      "reasons": [],
+      "fix": "The illustration fully meets the requirements of the prompt."
+    },
+    {
+      "id": "k100",
+      "name": "Victor",
+      "job_id": "aijob-e00ts3pqhh9hp6r8w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g04/cards/k100/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 604,
+      "tokens_out": 90,
+      "image_sha256": "682b10dd1ce44c5047becde7018c380a4ef0eed4d6db672fdca32e44855e3b23",
+      "reasons": [
+        "The background is dark blue instead of solid pure white.",
+        "The planetarium is not visible in the illustration.",
+        "The sticker does not have a thick white border, it has a white glow."
+      ],
+      "fix": "Regenerate the image, ensuring a solid pure white background, including a visible starry dome tabletop planetarium, and adding a thick white sticker border around the kitten."
+    },
+    {
+      "id": "k101",
+      "name": "Tina",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k101/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 614,
+      "tokens_out": 26,
+      "image_sha256": "21eb11e2055c41d10bde6bb39d75a15c300494e6811701bf42f86082395481bc",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k102",
+      "name": "Yuki",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k102/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 600,
+      "tokens_out": 26,
+      "image_sha256": "d6ae89cf13dc37b2f4a28c54bed0a14698c7f131a126a38960bc8d02470c1a05",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k103",
+      "name": "Carter",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k103/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 613,
+      "tokens_out": 27,
+      "image_sha256": "1c8fc7fa8c5f75f3a0c72d87a7d166b24d686a9d5ab33f642da36c088ede60ed",
+      "reasons": [],
+      "fix": "The illustration fully meets the requirements of the prompt."
+    },
+    {
+      "id": "k104",
+      "name": "Ruby",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k104/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 605,
+      "tokens_out": 26,
+      "image_sha256": "cecc37559578e93211d9bb43a0ac5ee7670ee6df2ea91163f1dc098aab54f4e9",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k105",
+      "name": "Hannah",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k105/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 598,
+      "tokens_out": 76,
+      "image_sha256": "883fd4879d11785c5a06c097ffd97af7e66ae3b0b59bdd4238e8f93f5f7a434f",
+      "reasons": [
+        "The illustration does not show an open colorful craft scrapbook (scrapbook).",
+        "The background is not solid pure white."
+      ],
+      "fix": "Revise the prompt to explicitly state the kitten is *with* an open colorful scrapbook. Add 'solid pure white background' to the prompt to ensure a white background."
+    },
+    {
+      "id": "k106",
+      "name": "Felix",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k106/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 601,
+      "tokens_out": 27,
+      "image_sha256": "11b9d37ddd51aca722302122d16698caa25a496202caa402ffafc40a1be7dbdc",
+      "reasons": [],
+      "fix": "The illustration fully meets the requirements of the prompt."
+    },
+    {
+      "id": "k107",
+      "name": "Kate",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k107/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 609,
+      "tokens_out": 26,
+      "image_sha256": "ed4e9b29dcaa54f06784c04398ba6b7033ac1a075e25a590d37f5ec215066363",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k108",
+      "name": "Frank",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k108/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 602,
+      "tokens_out": 121,
+      "image_sha256": "3b221cbbc0c593b740fd0889820a0442afd4c0ba65dbe8cb86d3b839539fbcbb",
+      "reasons": [
+        "The bookcase is not filled with colorful books, it appears to be a dark wooden structure with only a few books visible and they are not colorful.",
+        "The background is not solid pure white, it is transparent.",
+        "The illustration is not flat cel-shaded, it has gradients and highlights."
+      ],
+      "fix": "Revise the prompt to emphasize a fully visible, colorful bookcase with many books. Add 'flat cel-shading' to the prompt. Specify a solid pure white background. Ensure the background is truly white and not transparent."
+    },
+    {
+      "id": "k109",
+      "name": "Rose",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k109/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 609,
+      "tokens_out": 26,
+      "image_sha256": "6cdae993370c80d8be7f6318a48cb126cf381fd21d091c3f9bc1810f4b99043c",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k110",
+      "name": "Bob",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k110/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 613,
+      "tokens_out": 26,
+      "image_sha256": "83763c71ca711878f34410b62239d16dbbb89cb4d01e6f9bd3847d940f8dceb2",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k111",
+      "name": "Diana",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k111/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 600,
+      "tokens_out": 26,
+      "image_sha256": "d6ae89cf13dc37b2f4a28c54bed0a14698c7f131a126a38960bc8d02470c1a05",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k112",
+      "name": "Diana",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k112/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 608,
+      "tokens_out": 128,
+      "image_sha256": "30956f0e5362c6d906522504ddde641d1225313e47e55091704545dbae3ccdb5",
+      "reasons": [
+        "The background is deep blue, not solid pure white as requested.",
+        "The star chart is present, but it's a background element rather than a 'featured gift' the kitten is interacting with (unrolling/gazing at).",
+        "The sticker border is thin and not 'thick' as requested."
+      ],
+      "fix": "Revise the prompt to explicitly state 'solid pure white background' and 'the kitten is gazing at a deep-blue starry constellation star chart map that it is unrolling'. Also, add 'thick white sticker border' to the prompt."
+    },
+    {
+      "id": "k113",
+      "name": "Iris",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k113/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 605,
+      "tokens_out": 27,
+      "image_sha256": "cecc37559578e93211d9bb43a0ac5ee7670ee6df2ea91163f1dc098aab54f4e9",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k114",
+      "name": "Lily",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k114/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 602,
+      "tokens_out": 27,
+      "image_sha256": "dca2db325d36e11fba56c9089c2e25abf67bd7afd3d920cf1287d032e4098161",
+      "reasons": [],
+      "fix": "The illustration fully meets the requirements of the prompt."
+    },
+    {
+      "id": "k115",
+      "name": "Uma",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k115/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 602,
+      "tokens_out": 79,
+      "image_sha256": "075058687c5b85de8b772a4e3075ed0e11b9c24d26ac563fdb5152934ec9157f",
+      "reasons": [
+        "The illustration does not show a desk reading lamp. The kitten is reading a book, but the lamp is missing.",
+        "The background is not solid pure white."
+      ],
+      "fix": "Revise the prompt to explicitly include a desk reading lamp illuminating the kitten while it reads. Also, ensure the background is a solid pure white."
+    },
+    {
+      "id": "k116",
+      "name": "Nora",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k116/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 595,
+      "tokens_out": 27,
+      "image_sha256": "3522cdd65426fecbed52cbc1d8ea37ec2ed5845332b0f292ebc6dc5e07981292",
+      "reasons": [],
+      "fix": "The illustration fully meets the requirements of the prompt."
+    },
+    {
+      "id": "k117",
+      "name": "Sara",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k117/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 596,
+      "tokens_out": 27,
+      "image_sha256": "39559162399feecbcf75c5839c7b23eb062e1cb6877ab4cf711f4bd01c6d1153",
+      "reasons": [],
+      "fix": "The illustration fully meets the requirements of the prompt."
+    },
+    {
+      "id": "k118",
+      "name": "Yuki",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k118/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 612,
+      "tokens_out": 26,
+      "image_sha256": "edcad6551383eba5d8d66f14a1f3baf2fc6d14e36c8776edc56c19288fb3b68e",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k119",
+      "name": "Adam",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k119/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 604,
+      "tokens_out": 26,
+      "image_sha256": "49b289c2f1fbbd9aa416ed665a6e21aa27ee6371fedd57c29e2bf1b530640bc1",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k120",
+      "name": "Vera",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k120/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 597,
+      "tokens_out": 26,
+      "image_sha256": "3daa76309535cecf76316a378cdb213ce885decd1aece1b718bd5fb21bca2594",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k121",
+      "name": "Xander",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k121/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 601,
+      "tokens_out": 92,
+      "image_sha256": "55e991a14e308d12a6d31d1ef3e5218a3700d0a5ae2e911bb1b88a2789034957",
+      "reasons": [
+        "There is a signature visible in the bottom left corner of the image.",
+        "The tent is not colorful as requested in the prompt."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no signatures' and emphasize the need for a 'vibrant and colorful' tent. Consider adding examples of the desired tent style (e.g., 'rainbow striped tent', 'floral patterned tent')."
+    },
+    {
+      "id": "k122",
+      "name": "Isla",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k122/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 602,
+      "tokens_out": 79,
+      "image_sha256": "075058687c5b85de8b772a4e3075ed0e11b9c24d26ac563fdb5152934ec9157f",
+      "reasons": [
+        "The illustration does not show a desk reading lamp. The kitten is reading a book, but the lamp is missing.",
+        "The background is not solid pure white."
+      ],
+      "fix": "Revise the prompt to explicitly include a desk reading lamp illuminating the kitten while it reads. Also, ensure the background is a solid pure white."
+    },
+    {
+      "id": "k123",
+      "name": "Ian",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k123/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 602,
+      "tokens_out": 86,
+      "image_sha256": "99d2947b058864f246f3176ad145fca9207421b61d8fc3e574cc4cb8ba73aeb5",
+      "reasons": [
+        "The illustration shows a game controller, but not a bright handheld video game screen as requested in the prompt.",
+        "The illustration has a drop shadow, which is not specified in the prompt."
+      ],
+      "fix": "Revise the prompt to specifically request a handheld video game screen instead of just a controller. Remove the drop shadow from the prompt to ensure a flat illustration."
+    },
+    {
+      "id": "k124",
+      "name": "Hannah",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k124/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 604,
+      "tokens_out": 49,
+      "image_sha256": "bc0689a0bc4a621b5622aaf98e37c85b5d1941761ad4f0b269b8ae5df8ec7e93",
+      "reasons": [],
+      "fix": "The illustration fully meets the requirements of the prompt. All 'Must show' elements are present, and none of the 'Must not show' elements are included."
+    },
+    {
+      "id": "k125",
+      "name": "Owen",
+      "job_id": "aijob-e00r8d1awqxvczpr3k",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g05/cards/k125/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 600,
+      "tokens_out": 79,
+      "image_sha256": "d53fbb3605b2bc3141ca0fc91920bc15f13469128e01eb5dff7820d76c4fa630",
+      "reasons": [
+        "The illustration does not show the kitten tangled in colorful folded rolls of patterned fabric cloth (fabric).",
+        "The illustration lacks a thick white sticker border."
+      ],
+      "fix": "Regenerate the image, ensuring the kitten is playfully tangled in colorful folded rolls of patterned fabric cloth and add a thick white sticker border around the kitten."
+    },
+    {
+      "id": "k126",
+      "name": "Owen",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k126/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 600,
+      "tokens_out": 26,
+      "image_sha256": "6c15ad6bf2260c067a8906fc69ab383db0fcf82b04c6ad3c3b420b3c4d7958f3",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k127",
+      "name": "Owen",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k127/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 597,
+      "tokens_out": 27,
+      "image_sha256": "70bfc861c624c429673cbd1e741d0c5b1d988fa05a5f2666d9a50407b3646a19",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k128",
+      "name": "Owen",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k128/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 597,
+      "tokens_out": 27,
+      "image_sha256": "70bfc861c624c429673cbd1e741d0c5b1d988fa05a5f2666d9a50407b3646a19",
+      "reasons": [],
+      "fix": "The illustration fully meets the requirements of the prompt."
+    },
+    {
+      "id": "k129",
+      "name": "Yara",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k129/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 613,
+      "tokens_out": 27,
+      "image_sha256": "1c8fc7fa8c5f75f3a0c72d87a7d166b24d686a9d5ab33f642da36c088ede60ed",
+      "reasons": [],
+      "fix": "The illustration fully meets the requirements of the prompt."
+    },
+    {
+      "id": "k130",
+      "name": "Yuki",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k130/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 602,
+      "tokens_out": 26,
+      "image_sha256": "848078d12d1f59689a725caa4414232218345ca91c690f1c8087270e5bd0e22d",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k131",
+      "name": "Isla",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k131/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 600,
+      "tokens_out": 26,
+      "image_sha256": "d6ae89cf13dc37b2f4a28c54bed0a14698c7f131a126a38960bc8d02470c1a05",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k132",
+      "name": "Max",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k132/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 604,
+      "tokens_out": 26,
+      "image_sha256": "6c2cb46afbfa5684db7675d559d548097d1f84c8bdc8299dc68f15bfa0019f68",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k133",
+      "name": "Kara",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k133/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 604,
+      "tokens_out": 98,
+      "image_sha256": "26ca829d27b15320395a34a89c550949635a55ba18c5c5fc5292c1ab902c981e",
+      "reasons": [
+        "The karaoke machine speaker is not colorful and is barely visible.",
+        "The kitten's collar does not have a gold bell."
+      ],
+      "fix": "Revise the prompt to emphasize the colorful nature of the karaoke machine speaker and explicitly state the gold bell on the kitten's red collar. For example: 'a vibrant and colorful portable karaoke machine speaker' and 'a small red collar *with a visible gold bell*.'"
+    },
+    {
+      "id": "k134",
+      "name": "Paul",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k134/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 608,
+      "tokens_out": 27,
+      "image_sha256": "c8d423b8a454647cdb4b6c0d5f0b274c8c0219998de15a92d6187371d1fcf9c7",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k135",
+      "name": "Xara",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k135/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 605,
+      "tokens_out": 96,
+      "image_sha256": "baf92f2901c8a24ffe083008df7b495ba672d250c2ee32544aca212707d497b4",
+      "reasons": [
+        "The kitten does not have a red collar with a gold bell.",
+        "The illustration is not a flat cel-shaded vector illustration.",
+        "The background is not solid pure white."
+      ],
+      "fix": "Revise the prompt to explicitly state the kitten *must* have a red collar with a gold bell. Add 'flat cel-shaded vector illustration' to the prompt. Specify a solid white background in the prompt."
+    },
+    {
+      "id": "k136",
+      "name": "Ethan",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k136/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 598,
+      "tokens_out": 27,
+      "image_sha256": "d8511a3d36d9b3d734430429206401754a9fd6e4f49c06e4ef5e083c7424d690",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k137",
+      "name": "Tina",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k137/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 602,
+      "tokens_out": 26,
+      "image_sha256": "848078d12d1f59689a725caa4414232218345ca91c690f1c8087270e5bd0e22d",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k138",
+      "name": "Bella",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k138/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 601,
+      "tokens_out": 27,
+      "image_sha256": "ef95a03dccca2bc076e2f35fc6979af370128369e4e316736f860396aa852fa1",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k139",
+      "name": "Kara",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k139/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 600,
+      "tokens_out": 79,
+      "image_sha256": "d53fbb3605b2bc3141ca0fc91920bc15f13469128e01eb5dff7820d76c4fa630",
+      "reasons": [
+        "The illustration does not show colorful folded rolls of patterned fabric cloth (fabric).",
+        "The kitten is not tangled in the fabric."
+      ],
+      "fix": "Regenerate the image, ensuring the kitten is playfully tangled in colorful folded rolls of patterned fabric cloth as specified in the prompt. The kitten should be interacting with the fabric."
+    },
+    {
+      "id": "k140",
+      "name": "Owen",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k140/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 600,
+      "tokens_out": 26,
+      "image_sha256": "a60222dc090f6351f6326945d6ab38262d9b97d8a261d74e7f141f6a2724ffc1",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k141",
+      "name": "Xara",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k141/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 601,
+      "tokens_out": 27,
+      "image_sha256": "4c6b054d1c74e4f38a912a69de51866a815d7c17a240946fb14034f3196395a6",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k142",
+      "name": "Tom",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k142/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 601,
+      "tokens_out": 69,
+      "image_sha256": "55e991a14e308d12a6d31d1ef3e5218a3700d0a5ae2e911bb1b88a2789034957",
+      "reasons": [
+        "There is a signature visible in the bottom left corner of the image.",
+        "The tent is not colorful as requested in the prompt."
+      ],
+      "fix": "Remove the signature from the prompt and add 'brightly colored' or similar to the tent description to ensure it is colorful."
+    },
+    {
+      "id": "k143",
+      "name": "Uma",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k143/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 602,
+      "tokens_out": 85,
+      "image_sha256": "075058687c5b85de8b772a4e3075ed0e11b9c24d26ac563fdb5152934ec9157f",
+      "reasons": [
+        "The illustration does not show a desk reading lamp. The kitten is reading a book, but the 'featured gift' of a lamp is missing.",
+        "The background is not solid pure white."
+      ],
+      "fix": "Revise the prompt to explicitly include a desk reading lamp illuminating the kitten and the book. Also, ensure the background is a solid pure white."
+    },
+    {
+      "id": "k144",
+      "name": "Caleb",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k144/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 594,
+      "tokens_out": 93,
+      "image_sha256": "d173a6fcfab711ad1364aca38f93d3f9ad734022648c032a4a419dce4a0e4f42",
+      "reasons": [
+        "The kitten is holding a camera, not binoculars.",
+        "The collar does not have a gold bell."
+      ],
+      "fix": "Revise the prompt to explicitly state the kitten should be holding binoculars and ensure the collar includes a gold bell. For example: 'Die-cut kawaii kitten sticker illustration: ... curiously peering through a pair of binoculars, a small red collar *with a gold bell*, ...'"
+    },
+    {
+      "id": "k145",
+      "name": "Isla",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k145/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 602,
+      "tokens_out": 103,
+      "image_sha256": "99d2947b058864f246f3176ad145fca9207421b61d8fc3e574cc4cb8ba73aeb5",
+      "reasons": [
+        "The illustration shows a game controller, but not a bright handheld video game screen as requested in the prompt.",
+        "The illustration has a drop shadow, which is not specified in the prompt and deviates from the flat cel-shaded style."
+      ],
+      "fix": "Revise the prompt to specifically request a game controller *and* a handheld video game screen.  Add 'no drop shadows' to the negative prompts to enforce the flat cel-shaded style."
+    },
+    {
+      "id": "k146",
+      "name": "Jake",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k146/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 604,
+      "tokens_out": 133,
+      "image_sha256": "26ca829d27b15320395a34a89c550949635a55ba18c5c5fc5292c1ab902c981e",
+      "reasons": [
+        "The karaoke machine speaker is not colorful and is barely visible.",
+        "The red collar and gold bell are difficult to see."
+      ],
+      "fix": "Rewrite the prompt to emphasize the vibrant colors of the karaoke machine and the visibility of the collar and bell. For example: 'Die-cut kawaii kitten sticker illustration: Die-cut kawaii chibi sticker of a cute little orange tabby kitten with big round amber eyes, white paws, and a *bright red* collar with a *clearly visible* gold bell, enthusiastically singing into a microphone beside a *vibrant and colorful* portable karaoke machine speaker...'"
+    },
+    {
+      "id": "k147",
+      "name": "Xara",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k147/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 594,
+      "tokens_out": 100,
+      "image_sha256": "d173a6fcfab711ad1364aca38f93d3f9ad734022648c032a4a419dce4a0e4f42",
+      "reasons": [
+        "The kitten is holding a camera, not binoculars.",
+        "The collar does not have a gold bell."
+      ],
+      "fix": "Revise the prompt to specifically request the kitten holding binoculars instead of a camera, and explicitly state the bell on the collar should be gold. For example: 'Die-cut kawaii kitten sticker illustration: ... curiously peering through a pair of binoculars, ... a small red collar *with a gold bell*, ...'"
+    },
+    {
+      "id": "k148",
+      "name": "Zoe",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k148/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 608,
+      "tokens_out": 26,
+      "image_sha256": "9970f4f1f1028ce2a4606a74b333de3d050302c4632caad08f97e2191a0abf30",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k149",
+      "name": "Carter",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k149/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 600,
+      "tokens_out": 92,
+      "image_sha256": "45fcd50153d5916c2a7a7e8eb6ac8c091ac4982e24bbdb250f5b519320f00546",
+      "reasons": [
+        "The illustration does not show colorful superhero action figures as requested in the prompt.",
+        "The kitten is wearing a cape, but is not 'playfully striking a heroic cape pose beside' the action figures."
+      ],
+      "fix": "Regenerate the image, ensuring the inclusion of colorful superhero action figures alongside the kitten, and that the kitten is posed as if interacting with them in a heroic way."
+    },
+    {
+      "id": "k150",
+      "name": "Diana",
+      "job_id": "aijob-e00evc9a56eps6qwba",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g06/cards/k150/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 614,
+      "tokens_out": 26,
+      "image_sha256": "21eb11e2055c41d10bde6bb39d75a15c300494e6811701bf42f86082395481bc",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k151",
+      "name": "Xara",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k151/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 600,
+      "tokens_out": 73,
+      "image_sha256": "3432cc25c42467d299701af58264c181dd51ef6e8394d561d08ef9f382c0ac8e",
+      "reasons": [
+        "The illustration shows a game controller, but not a colorful handheld gaming console as requested in the prompt.",
+        "The background is not solid pure white."
+      ],
+      "fix": "Revise the prompt to specifically request a handheld gaming console instead of just a controller. Ensure the background is a solid pure white."
+    },
+    {
+      "id": "k152",
+      "name": "Owen",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k152/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 609,
+      "tokens_out": 26,
+      "image_sha256": "ed4e9b29dcaa54f06784c04398ba6b7033ac1a075e25a590d37f5ec215066363",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k153",
+      "name": "Xander",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k153/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 612,
+      "tokens_out": 26,
+      "image_sha256": "edcad6551383eba5d8d66f14a1f3baf2fc6d14e36c8776edc56c19288fb3b68e",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k154",
+      "name": "Tina",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k154/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 598,
+      "tokens_out": 76,
+      "image_sha256": "883fd4879d11785c5a06c097ffd97af7e66ae3b0b59bdd4238e8f93f5f7a434f",
+      "reasons": [
+        "The illustration does not show an open colorful craft scrapbook (scrapbook).",
+        "The background is not solid pure white."
+      ],
+      "fix": "Revise the prompt to explicitly state the kitten is *with* an open colorful scrapbook. Add 'solid pure white background' to the prompt to ensure a white background."
+    },
+    {
+      "id": "k155",
+      "name": "Henry",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k155/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 597,
+      "tokens_out": 27,
+      "image_sha256": "70bfc861c624c429673cbd1e741d0c5b1d988fa05a5f2666d9a50407b3646a19",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k156",
+      "name": "Owen",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k156/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 594,
+      "tokens_out": 27,
+      "image_sha256": "bf78cbead10d47a5bf4e8e6358f9bc0038498d88722232b78ae9224f1a78cd05",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k157",
+      "name": "Daisy",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k157/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 613,
+      "tokens_out": 122,
+      "image_sha256": "2c6bacac0c932ebaf79727f8150c46de1c3905a0f6588b034b390dd33f78bcc8",
+      "reasons": [
+        "The background is not solid pure white.",
+        "There are musical notes visible, which could be interpreted as 'text' or 'letters' and are prohibited by the brief.",
+        "The sticker border is not thick white, it's a thin black line with a white outline."
+      ],
+      "fix": "Revise the prompt to explicitly state 'solid white background' and 'thick white sticker border'. Add 'no musical notes' to the 'Must not show' list. Consider adding 'flat shading' to the prompt to reinforce the desired style."
+    },
+    {
+      "id": "k158",
+      "name": "Jake",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k158/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 604,
+      "tokens_out": 26,
+      "image_sha256": "49b289c2f1fbbd9aa416ed665a6e21aa27ee6371fedd57c29e2bf1b530640bc1",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k159",
+      "name": "Ian",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k159/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 594,
+      "tokens_out": 27,
+      "image_sha256": "bf78cbead10d47a5bf4e8e6358f9bc0038498d88722232b78ae9224f1a78cd05",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k160",
+      "name": "Jake",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k160/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 608,
+      "tokens_out": 132,
+      "image_sha256": "30956f0e5362c6d906522504ddde641d1225313e47e55091704545dbae3ccdb5",
+      "reasons": [
+        "The background is deep blue, not solid pure white as requested.",
+        "The star chart is present, but it's a background element rather than a 'featured gift' the kitten is interacting with (unrolling/gazing at).",
+        "The sticker border is thin and not 'thick' as requested."
+      ],
+      "fix": "Revise the prompt to explicitly state 'solid pure white background' and 'the kitten is gazing at a deep-blue starry constellation star chart map that is being unrolled in front of it'. Also, add 'thick white sticker border' to the prompt."
+    },
+    {
+      "id": "k161",
+      "name": "Frank",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k161/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 597,
+      "tokens_out": 26,
+      "image_sha256": "70bfc861c624c429673cbd1e741d0c5b1d988fa05a5f2666d9a50407b3646a19",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k162",
+      "name": "Mia",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k162/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 602,
+      "tokens_out": 26,
+      "image_sha256": "764f64f3c7981566d6623b0fb942cc438f45e6e6736a094087bc5890ef6b341d",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k163",
+      "name": "Will",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k163/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 602,
+      "tokens_out": 111,
+      "image_sha256": "3b221cbbc0c593b740fd0889820a0442afd4c0ba65dbe8cb86d3b839539fbcbb",
+      "reasons": [
+        "The bookcase is not fully visible and doesn't appear to be filled with colorful books as requested.",
+        "The background is not solid white.",
+        "The sticker border is not thick and white as requested."
+      ],
+      "fix": "Revise the prompt to emphasize the need for a fully visible bookcase filled with distinctly colorful books. Add 'thick white sticker border' and 'solid pure white background' to the prompt to ensure these elements are included. Consider adding 'full bookcase' to the prompt."
+    },
+    {
+      "id": "k164",
+      "name": "Maya",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k164/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 599,
+      "tokens_out": 76,
+      "image_sha256": "d65b1057f0f3bc07cfcebebc7fa96506d0a1ce17ef5c00169d6f301cb48ac09f",
+      "reasons": [
+        "The kitten is not wearing dance shoes.",
+        "The sticker border is not thick and white."
+      ],
+      "fix": "Revise the prompt to explicitly state the dance shoes should be visible on the kitten's paws. Add 'thick white sticker border' to the prompt to ensure it's included in the illustration."
+    },
+    {
+      "id": "k165",
+      "name": "Vera",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k165/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 600,
+      "tokens_out": 27,
+      "image_sha256": "3e0989b3ab984cf347f350efc007dfed6b7c48881d71c3f23fcccfbbc4ebecd9",
+      "reasons": [],
+      "fix": "The illustration fully satisfies the prompt's requirements."
+    },
+    {
+      "id": "k166",
+      "name": "Liam",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k166/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 601,
+      "tokens_out": 26,
+      "image_sha256": "998e166d103842785f605d72544b24540c7490405f7cd235de9e7f49fdae404f",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k167",
+      "name": "Nate",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k167/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 605,
+      "tokens_out": 83,
+      "image_sha256": "05c0b5c9e5dfe8efb92c0ed38873f93e68fdd922d7516f73b227eac97381f894",
+      "reasons": [
+        "The illustration does not show colorful spools of 3D printer filament (filament).",
+        "There is a signature in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state the kitten is interacting with colorful spools of 3D printer filament. Add 'no signatures' to the 'Must not show' list."
+    },
+    {
+      "id": "k168",
+      "name": "Kate",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k168/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 597,
+      "tokens_out": 27,
+      "image_sha256": "3daa76309535cecf76316a378cdb213ce885decd1aece1b718bd5fb21bca2594",
+      "reasons": [],
+      "fix": "The illustration fully meets the requirements of the prompt."
+    },
+    {
+      "id": "k169",
+      "name": "George",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k169/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 605,
+      "tokens_out": 26,
+      "image_sha256": "430334534807503fb9d22e4fb22e1df6a6caafb36c5f1a623791874252120330",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k170",
+      "name": "Sam",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k170/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 599,
+      "tokens_out": 84,
+      "image_sha256": "d65b1057f0f3bc07cfcebebc7fa96506d0a1ce17ef5c00169d6f301cb48ac09f",
+      "reasons": [
+        "The kitten is not wearing dance shoes.",
+        "The sticker border is not thick and white, it's transparent and has a dark outline."
+      ],
+      "fix": "Revise the prompt to explicitly state the kitten *must* be wearing visible dance shoes. Add 'thick white sticker border' to the prompt to ensure it's included in the illustration."
+    },
+    {
+      "id": "k171",
+      "name": "Tom",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k171/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 611,
+      "tokens_out": 27,
+      "image_sha256": "fd309ebc804dadc8b70691cf623fe32c1b35b5fa88a58226936f575371273619",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k172",
+      "name": "Noah",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k172/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 604,
+      "tokens_out": 26,
+      "image_sha256": "6c2cb46afbfa5684db7675d559d548097d1f84c8bdc8299dc68f15bfa0019f68",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k173",
+      "name": "Felix",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k173/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 600,
+      "tokens_out": 27,
+      "image_sha256": "d6ae89cf13dc37b2f4a28c54bed0a14698c7f131a126a38960bc8d02470c1a05",
+      "reasons": [],
+      "fix": "The illustration fully satisfies the prompt's requirements."
+    },
+    {
+      "id": "k174",
+      "name": "Riley",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k174/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 603,
+      "tokens_out": 27,
+      "image_sha256": "f6c607c877c6a418331d0f674e128d0d456c483d7bcd49110e5b6ff1266f9e9c",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k175",
+      "name": "Penny",
+      "job_id": "aijob-e00zz614vmb13871a3",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g07/cards/k175/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 608,
+      "tokens_out": 132,
+      "image_sha256": "30956f0e5362c6d906522504ddde641d1225313e47e55091704545dbae3ccdb5",
+      "reasons": [
+        "The background is deep blue, not solid pure white as requested.",
+        "The star chart is present, but it's a background element rather than a 'featured gift' the kitten is interacting with (unrolling/gazing at).",
+        "The sticker border is thin and not 'thick' as requested."
+      ],
+      "fix": "Revise the prompt to explicitly state 'solid pure white background' and 'the kitten is gazing at a deep-blue starry constellation star chart map that is being unrolled in front of it'. Also, add 'thick white sticker border' to the prompt."
+    },
+    {
+      "id": "k176",
+      "name": "Frank",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k176/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 598,
+      "tokens_out": 27,
+      "image_sha256": "d8511a3d36d9b3d734430429206401754a9fd6e4f49c06e4ef5e083c7424d690",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k177",
+      "name": "Peter",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k177/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 600,
+      "tokens_out": 79,
+      "image_sha256": "d53fbb3605b2bc3141ca0fc91920bc15f13469128e01eb5dff7820d76c4fa630",
+      "reasons": [
+        "The illustration does not show colorful folded rolls of patterned fabric cloth (fabric).",
+        "The kitten is not tangled in the fabric."
+      ],
+      "fix": "Regenerate the image, ensuring the kitten is playfully tangled in colorful folded rolls of patterned fabric cloth as specified in the prompt. The kitten should be interacting with the fabric."
+    },
+    {
+      "id": "k178",
+      "name": "Wendy",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k178/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 595,
+      "tokens_out": 27,
+      "image_sha256": "2a9e9aeb05ade67d1acfad7611fe5f62f025ca90475b133eaf18e14d43a763de",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k179",
+      "name": "Hugo",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k179/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 600,
+      "tokens_out": 26,
+      "image_sha256": "a60222dc090f6351f6326945d6ab38262d9b97d8a261d74e7f141f6a2724ffc1",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k180",
+      "name": "Charlie",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k180/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 598,
+      "tokens_out": 76,
+      "image_sha256": "883fd4879d11785c5a06c097ffd97af7e66ae3b0b59bdd4238e8f93f5f7a434f",
+      "reasons": [
+        "The illustration does not show an open colorful craft scrapbook (scrapbook).",
+        "The background is not solid pure white."
+      ],
+      "fix": "Revise the prompt to explicitly state the kitten is *with* an open colorful scrapbook. Add 'solid pure white background' to the prompt to ensure a white background."
+    },
+    {
+      "id": "k181",
+      "name": "Yuki",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k181/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 601,
+      "tokens_out": 26,
+      "image_sha256": "39d6ff74ccf555c72e7dd475bb280201db1279500856ab0e74324b430c232ae0",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k182",
+      "name": "Sara",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k182/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 606,
+      "tokens_out": 26,
+      "image_sha256": "5e483da46951797cb8db8bd45338ee735296c96aa7910091bb837ff44dc86d67",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k183",
+      "name": "Lily",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k183/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 606,
+      "tokens_out": 26,
+      "image_sha256": "5e483da46951797cb8db8bd45338ee735296c96aa7910091bb837ff44dc86d67",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k184",
+      "name": "Kara",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k184/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 609,
+      "tokens_out": 26,
+      "image_sha256": "ed4e9b29dcaa54f06784c04398ba6b7033ac1a075e25a590d37f5ec215066363",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k185",
+      "name": "Ethan",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k185/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 597,
+      "tokens_out": 183,
+      "image_sha256": "2014f6d28293d5da2b12b9022d6430d9e790a042c5380febdbd56e0f35542bae",
+      "reasons": [
+        "The illustration does not show the cute colorful toy robots (Robots) as requested in the 'Must show' section of the brief.",
+        "The illustration does not show the kitten high-fiving the robots."
+      ],
+      "fix": "Revise the prompt to explicitly state the kitten is high-fiving colorful toy robots. For example: 'Die-cut kawaii kitten sticker illustration: Die-cut kawaii chibi sticker of a cute little orange tabby kitten with big round amber eyes, white paws, and a small red collar with a gold bell, playfully high-fiving cute colorful toy robots, bold clean dark outline, thick white sticker border, flat cel-shaded vector illustration, full body, centered composition, solid pure white background, no humans, no human faces, no text, no letters, no signatures, no logos, no brand names.'"
+    },
+    {
+      "id": "k186",
+      "name": "Charlie",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k186/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 597,
+      "tokens_out": 27,
+      "image_sha256": "7b899b8172ecf930946f779ee0e8579dd3a49a2c9dacc01f12b849bc66653585",
+      "reasons": [],
+      "fix": "The illustration fully satisfies the prompt's requirements."
+    },
+    {
+      "id": "k187",
+      "name": "Zara",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k187/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 613,
+      "tokens_out": 26,
+      "image_sha256": "83763c71ca711878f34410b62239d16dbbb89cb4d01e6f9bd3847d940f8dceb2",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k188",
+      "name": "Yuki",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k188/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 609,
+      "tokens_out": 27,
+      "image_sha256": "6cdae993370c80d8be7f6318a48cb126cf381fd21d091c3f9bc1810f4b99043c",
+      "reasons": [],
+      "fix": "The illustration adheres to all requirements of the prompt."
+    },
+    {
+      "id": "k189",
+      "name": "Brooke",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k189/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 607,
+      "tokens_out": 27,
+      "image_sha256": "f8e21baa848ec1d22caa455e675360ba0e74e605d649c21d3998792dd92bbe79",
+      "reasons": [],
+      "fix": "The illustration fully meets the requirements of the prompt."
+    },
+    {
+      "id": "k190",
+      "name": "Eva",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k190/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 603,
+      "tokens_out": 26,
+      "image_sha256": "0aa5a44b68e1175a8e6ef1a6e14c81c275e976294b567acb85fc6dfb395e838c",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k191",
+      "name": "Bella",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k191/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 604,
+      "tokens_out": 91,
+      "image_sha256": "682b10dd1ce44c5047becde7018c380a4ef0eed4d6db672fdca32e44855e3b23",
+      "reasons": [
+        "The background is dark blue instead of solid pure white.",
+        "The planetarium is not visible in the illustration.",
+        "The sticker does not have a thick white border, it has a glowing white aura."
+      ],
+      "fix": "Regenerate the image, ensuring a solid pure white background, including a visible starry dome tabletop planetarium, and adding a thick white sticker border around the kitten."
+    },
+    {
+      "id": "k192",
+      "name": "Alice",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k192/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 605,
+      "tokens_out": 26,
+      "image_sha256": "430334534807503fb9d22e4fb22e1df6a6caafb36c5f1a623791874252120330",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k193",
+      "name": "Bella",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k193/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 607,
+      "tokens_out": 84,
+      "image_sha256": "b0b411bac74dd67087a2ab98c63218b1f0b50499f81985226d1bf688dd294eb3",
+      "reasons": [
+        "The illustration shows a kitten *as* a unicorn, not hugging a unicorn plushie.",
+        "The kitten is not orange tabby, it's more of a calico/ginger and white."
+      ],
+      "fix": "Revise the prompt to specifically request a kitten hugging a separate unicorn plush toy. Clarify the kitten's coloring as orange tabby."
+    },
+    {
+      "id": "k194",
+      "name": "Bella",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k194/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 605,
+      "tokens_out": 26,
+      "image_sha256": "cecc37559578e93211d9bb43a0ac5ee7670ee6df2ea91163f1dc098aab54f4e9",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k195",
+      "name": "Olivia",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k195/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 605,
+      "tokens_out": 83,
+      "image_sha256": "05c0b5c9e5dfe8efb92c0ed38873f93e68fdd922d7516f73b227eac97381f894",
+      "reasons": [
+        "The illustration does not show colorful spools of 3D printer filament (filament).",
+        "There is a signature in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state the kitten is interacting with colorful spools of 3D printer filament. Add 'no signatures' to the 'Must not show' list."
+    },
+    {
+      "id": "k196",
+      "name": "Riley",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k196/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 600,
+      "tokens_out": 26,
+      "image_sha256": "d6ae89cf13dc37b2f4a28c54bed0a14698c7f131a126a38960bc8d02470c1a05",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k197",
+      "name": "Tom",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k197/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 602,
+      "tokens_out": 26,
+      "image_sha256": "cb1e9742c9acb5d28fb9f990fbe24b1a741b430b1d147466a3d67a62db36920c",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k198",
+      "name": "Iris",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k198/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 597,
+      "tokens_out": 26,
+      "image_sha256": "3daa76309535cecf76316a378cdb213ce885decd1aece1b718bd5fb21bca2594",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k199",
+      "name": "Frank",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k199/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 606,
+      "tokens_out": 26,
+      "image_sha256": "8b77af3cf95c36bc5580791af892b6c4c15979b2c2e9a8ac80f3913a73626018",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the prompt."
+    },
+    {
+      "id": "k200",
+      "name": "Bella",
+      "job_id": "aijob-e00j18qknrpm610wgy",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-kittens-8x25/g08/cards/k200/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 600,
+      "tokens_out": 92,
+      "image_sha256": "45fcd50153d5916c2a7a7e8eb6ac8c091ac4982e24bbdb250f5b519320f00546",
+      "reasons": [
+        "The illustration does not show colorful superhero action figures as requested in the prompt.",
+        "The kitten is wearing a cape, but is not 'playfully striking a heroic cape pose beside' the action figures."
+      ],
+      "fix": "Regenerate the image, ensuring the inclusion of colorful superhero action figures alongside the kitten, and that the kitten is posed as if interacting with them in a heroic manner."
+    }
+  ]
+}
